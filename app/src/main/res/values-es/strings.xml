@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Palmetto Smile Studio</string>
+    <string name="splash_subtitle">Una experiencia de consulta digital de Palmetto Dental Studio</string>
+
+    <!-- Common -->
+    <string name="action_continue">Continuar</string>
+    <string name="action_back">Atrás</string>
+    <string name="action_skip">Omitir</string>
+    <string name="action_get_started">Comenzar</string>
+    <string name="action_save_and_exit">Guardar y salir</string>
+    <string name="action_cancel">Cancelar</string>
+    <string name="action_retry">Intentar de nuevo</string>
+    <string name="action_done">Listo</string>
+    <string name="action_submit">Enviar</string>
+    <string name="action_call">Llamar</string>
+    <string name="action_close">Cerrar</string>
+    <string name="error_generic">Algo salió mal. Por favor, inténtalo de nuevo.</string>
+    <string name="error_offline">Parece que no tienes conexión. Verifica tu conexión e inténtalo de nuevo.</string>
+    <string name="not_now">Ahora no</string>
+
+    <!-- Bottom navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_assessment">Evaluación</string>
+    <string name="nav_explore">Explorar</string>
+    <string name="nav_appointments">Citas</string>
+    <string name="nav_more">Más</string>
+</resources>

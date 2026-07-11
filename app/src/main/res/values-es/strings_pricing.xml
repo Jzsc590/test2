@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pricing_title">Precios generales</string>
+    <string name="pricing_disclaimer">Los precios son solo estimaciones generales de planificación. Las tarifas finales dependen de tu examen, radiografías, complejidad del tratamiento, materiales, beneficios del seguro y plan de tratamiento personalizado.</string>
+    <string name="pricing_not_configured">Contacta a Palmetto Dental Studio para conocer los precios actuales.</string>
+    <string name="pricing_starting_at">Desde %1$s</string>
+    <string name="pricing_range">%1$s–%2$s</string>
+    <string name="pricing_examination_required">Se requiere un examen antes de comenzar este tratamiento.</string>
+    <string name="pricing_financing_available">Es posible que haya opciones de financiamiento disponibles.</string>
+    <string name="pricing_last_updated">Última actualización %1$s</string>
+
+    <string name="pricing_category_professional_whitening">Blanqueamiento profesional</string>
+    <string name="pricing_category_dental_bonding">Resina dental (por diente)</string>
+    <string name="pricing_category_porcelain_veneers">Carillas de porcelana (por diente)</string>
+    <string name="pricing_category_clear_aligners">Alineadores transparentes</string>
+    <string name="pricing_category_dental_implant">Tratamiento de implante dental</string>
+    <string name="pricing_category_crown">Corona</string>
+    <string name="pricing_category_bridge">Puente</string>
+    <string name="pricing_category_emergency_examination">Examen de emergencia</string>
+    <string name="pricing_category_new_patient_examination">Examen de paciente nuevo</string>
+    <string name="pricing_category_cleaning">Limpieza</string>
+
+    <string name="pricing_unit_flat">Tarifa fija</string>
+    <string name="pricing_unit_per_tooth">Por diente</string>
+    <string name="pricing_unit_per_arch">Por arco</string>
+    <string name="pricing_unit_per_visit">Por visita</string>
+
+    <!-- Payment estimator -->
+    <string name="estimator_title">Estimador de pago mensual</string>
+    <string name="estimator_treatment_amount">Monto estimado del tratamiento</string>
+    <string name="estimator_down_payment">Pago inicial</string>
+    <string name="estimator_term_title">Plazo de financiamiento</string>
+    <string name="estimator_term_months">%1$d meses</string>
+    <string name="estimator_zero_interest_badge">Ejemplo sin intereses</string>
+    <string name="estimator_interest_bearing_badge">Ejemplo con intereses</string>
+    <string name="estimator_monthly_payment">Pago mensual estimado</string>
+    <string name="estimator_total_of_payments">Total de pagos</string>
+    <string name="estimator_total_interest">Interés total</string>
+    <string name="estimator_third_party_note">El financiamiento puede ofrecerse a través de %1$s.</string>
+    <string name="estimator_disclaimer">Esta estimación es solo para fines educativos. El financiamiento está sujeto a los términos del proveedor, aprobación de crédito y costo final del tratamiento.</string>
+</resources>

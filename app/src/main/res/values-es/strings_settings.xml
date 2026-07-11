@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">Más</string>
+    <string name="settings_language">Idioma</string>
+    <string name="settings_privacy">Aviso de privacidad</string>
+    <string name="settings_terms">Términos de uso</string>
+    <string name="settings_accessibility">Accesibilidad</string>
+    <string name="settings_staff_login">Inicio de sesión del personal</string>
+    <string name="settings_about">Acerca de Palmetto Smile Studio</string>
+    <string name="settings_version">Versión %1$s</string>
+
+    <string name="privacy_title">Aviso de privacidad</string>
+    <string name="privacy_body">Palmetto Dental Studio trata la información y las fotos que compartes con cuidado y privacidad. La información que envías se usa únicamente para revisar tu solicitud de consulta y para darte seguimiento. Las fotos se almacenan de forma segura y solo son vistas por nuestro equipo clínico y de recepción con el fin de comprender tus metas antes de un examen en persona. Puedes solicitar que se elimine tu información en cualquier momento contactando a nuestro consultorio. No vendemos tu información.</string>
+
+    <string name="terms_title">Términos de uso</string>
+    <string name="terms_body">Palmetto Smile Studio ofrece educación dental general, estimaciones de precios y una forma de solicitar una consulta con Palmetto Dental Studio. Nada en esta aplicación es un diagnóstico, un plan de tratamiento ni una garantía de resultados. Un dentista con licencia debe examinarte en persona antes de confirmar cualquier tratamiento. Al usar esta aplicación, aceptas que la información que envías es precisa según tu mejor conocimiento y que Palmetto Dental Studio puede contactarte sobre tu solicitud usando los datos que proporciones.</string>
+
+    <string name="accessibility_title">Accesibilidad</string>
+    <string name="accessibility_body">Palmetto Smile Studio está construido con Jetpack Compose y Material 3, que admiten el escalado de fuente del sistema, lectores de pantalla como TalkBack y configuraciones de alto contraste. Si encuentras alguna parte de la aplicación difícil de usar con tecnología de asistencia, avísale a Palmetto Dental Studio para que podamos mejorarla.</string>
+</resources>

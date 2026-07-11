@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appointments_title">Citas</string>
+    <string name="appointments_empty_state">Aún no tienes solicitudes de citas.</string>
+    <string name="appointments_empty_cta">Solicitar una cita</string>
+    <string name="appointment_status_requested">Solicitada</string>
+    <string name="appointment_status_confirmed">Confirmada</string>
+    <string name="appointment_status_rescheduled">Reprogramada</string>
+    <string name="appointment_status_cancelled">Cancelada</string>
+    <string name="appointment_status_completed">Completada</string>
+    <string name="appointment_detail_title">Detalles de la cita</string>
+    <string name="appointment_detail_requested_date">Fecha solicitada</string>
+    <string name="appointment_detail_confirmed_date">Fecha confirmada</string>
+    <string name="appointment_detail_time_preference">Horario preferido</string>
+    <string name="appointment_detail_note">Nota</string>
+</resources>

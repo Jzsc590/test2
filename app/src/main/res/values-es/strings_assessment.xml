@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Start -->
+    <string name="assessment_start_title">Tu evaluación privada de sonrisa</string>
+    <string name="assessment_start_body">Cuéntanos qué te gustaría mejorar, comparte algunas fotos si lo deseas y explora tus opciones, sin ninguna obligación de comenzar un tratamiento.</string>
+    <string name="assessment_resume_title">Bienvenido de nuevo</string>
+    <string name="assessment_resume_body">Tienes una evaluación en curso. Continúa donde la dejaste o comienza de nuevo.</string>
+    <string name="assessment_action_start_over">Comenzar de nuevo</string>
+
+    <!-- Step labels -->
+    <string name="assessment_step_label_concerns">Tus inquietudes</string>
+    <string name="assessment_step_label_goals">Tus metas</string>
+    <string name="assessment_step_label_history">Historial dental</string>
+    <string name="assessment_step_label_photos">Fotos de tu sonrisa</string>
+    <string name="assessment_step_label_preview">Vista previa de sonrisa</string>
+    <string name="assessment_step_label_options">Tus opciones</string>
+    <string name="assessment_step_label_pricing">Precios</string>
+    <string name="assessment_step_label_contact">Información de contacto</string>
+
+    <!-- Step 1: concerns -->
+    <string name="assessment_concerns_title">¿Qué te gustaría mejorar más?</string>
+    <string name="assessment_concerns_subtitle">Selecciona todas las que apliquen. No hay una respuesta incorrecta.</string>
+    <string name="assessment_concerns_notes_label">Cuéntanos más sobre lo que has notado o lo que te gustaría cambiar.</string>
+    <string name="assessment_concerns_notes_char_count">%1$d / %2$d</string>
+
+    <string name="concern_whiten_teeth">Blanquear mis dientes</string>
+    <string name="concern_straighten_teeth">Enderezar mis dientes</string>
+    <string name="concern_close_gaps">Cerrar espacios o separaciones</string>
+    <string name="concern_repair_chipped_tooth">Reparar un diente astillado</string>
+    <string name="concern_repair_broken_tooth">Reparar un diente roto</string>
+    <string name="concern_improve_tooth_shape">Mejorar la forma de un diente</string>
+    <string name="concern_replace_missing_tooth">Reemplazar un diente faltante</string>
+    <string name="concern_improve_several_teeth">Mejorar varios dientes</string>
+    <string name="concern_reduce_visible_staining">Reducir manchas visibles</string>
+    <string name="concern_address_tooth_pain">Atender un dolor dental</string>
+    <string name="concern_improve_old_dental_work">Mejorar trabajo dental anterior</string>
+    <string name="concern_improve_entire_smile">Mejorar toda mi sonrisa</string>
+    <string name="concern_not_sure">No estoy seguro/a</string>
+    <string name="concern_something_else">Algo más</string>
+
+    <!-- Step 2: goals -->
+    <string name="assessment_goals_priority_title">¿Qué es lo más importante para ti?</string>
+    <string name="assessment_goals_timeline_title">¿Cuándo te gustaría comenzar?</string>
+
+    <string name="priority_natural_looking_result">Un resultado de apariencia natural</string>
+    <string name="priority_most_affordable_option">La opción más económica</string>
+    <string name="priority_fastest_available_option">La opción más rápida disponible</string>
+    <string name="priority_long_lasting_result">Un resultado duradero</string>
+    <string name="priority_minimal_dental_work">Trabajo dental mínimo</string>
+    <string name="priority_one_specific_tooth">Mejorar un diente específico</string>
+    <string name="priority_entire_smile">Mejorar toda mi sonrisa</string>
+    <string name="priority_understand_all_options">Entender todas las opciones disponibles</string>
+
+    <string name="timeline_as_soon_as_possible">Lo antes posible</string>
+    <string name="timeline_within_one_month">Dentro de un mes</string>
+    <string name="timeline_within_three_months">Dentro de tres meses</string>
+    <string name="timeline_within_six_months">Dentro de seis meses</string>
+    <string name="timeline_researching_only">Solo estoy investigando por ahora</string>
+
+    <!-- Step 3: dental history -->
+    <string name="history_has_pain">¿Estás experimentando dolor actualmente?</string>
+    <string name="history_pain_severity">¿Qué tan intenso es el dolor, de 0 a 10?</string>
+    <string name="history_has_swelling">¿Tienes hinchazón actualmente?</string>
+    <string name="history_has_bleeding">¿Tienes sangrado activo?</string>
+    <string name="history_has_broken_tooth">¿Tienes un diente roto?</string>
+    <string name="history_tooth_knocked_out">¿Se te desprendió un diente?</string>
+    <string name="history_recent_trauma">¿Sufriste recientemente un trauma facial o dental?</string>
+    <string name="history_seeing_another_dentist">¿Estás viendo actualmente a otro dentista?</string>
+    <string name="history_has_treatment_plan">¿Ya has recibido un plan de tratamiento?</string>
+    <string name="history_has_insurance">¿Tienes seguro dental?</string>
+    <string name="history_wants_payment_plans">¿Te interesan las opciones de pago mensual?</string>
+    <string name="history_has_anxiety">¿Las visitas al dentista te generan ansiedad?</string>
+    <string name="history_anxiety_followup">¿Qué es lo que más te preocupa de las visitas dentales?</string>
+
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+
+    <string name="anxiety_fear_of_pain">Miedo al dolor</string>
+    <string name="anxiety_fear_of_needles">Miedo a las agujas</string>
+    <string name="anxiety_embarrassment">Vergüenza</string>
+    <string name="anxiety_cost_concerns">Preocupación por el costo</string>
+    <string name="anxiety_previous_negative_experience">Experiencia negativa previa</string>
+    <string name="anxiety_sensitivity_to_sounds">Sensibilidad a los sonidos</string>
+    <string name="anxiety_trouble_staying_comfortable">Dificultad para sentirme cómodo/a</string>
+    <string name="anxiety_general_anxiety">Ansiedad en general</string>
+    <string name="anxiety_something_else">Algo más</string>
+
+    <!-- Step 4: photos -->
+    <string name="assessment_photos_title">Fotos de tu sonrisa (opcional)</string>
+    <string name="assessment_photos_subtitle">Las fotos ayudan al equipo de Palmetto Dental Studio a entender tus metas, pero nunca son obligatorias.</string>
+    <string name="photo_slot_full_smile">Foto de sonrisa completa</string>
+    <string name="photo_slot_teeth_together_front">Dientes juntos, de frente</string>
+    <string name="photo_slot_upper_teeth">Dientes superiores</string>
+    <string name="photo_slot_lower_teeth">Dientes inferiores</string>
+    <string name="photo_slot_area_of_concern">Área específica de interés</string>
+    <string name="action_take_photo">Tomar foto</string>
+    <string name="action_choose_photo">Elegir foto</string>
+    <string name="action_replace_photo">Reemplazar</string>
+    <string name="action_delete_photo">Eliminar</string>
+    <string name="photo_uploading">Subiendo…</string>
+    <string name="photo_uploaded">Subida</string>
+    <string name="photo_upload_failed">Error al subir</string>
+    <string name="photo_notice">Tus fotos se usarán únicamente para revisar tu solicitud de consulta. Las fotos no reemplazan las radiografías ni un examen dental en persona.</string>
+    <string name="photo_consent_checkbox">Doy mi consentimiento para que Palmetto Dental Studio reciba y revise las fotos que envío con fines de consulta.</string>
+    <string name="photo_privacy_link">Lee nuestro aviso de privacidad</string>
+    <string name="photo_file_too_large">Esta foto es demasiado grande. Por favor, elige una foto más pequeña.</string>
+    <string name="photo_unsupported_type">Este tipo de archivo no es compatible. Por favor, elige una foto JPG, PNG, HEIC o WebP.</string>
+
+    <!-- Smile preview -->
+    <string name="preview_title">¿Te gustaría solicitar una vista previa visual de tu sonrisa?</string>
+    <string name="preview_choice_yes_show_preview">Sí, muéstrame una posible vista previa cosmética</string>
+    <string name="preview_choice_info_only">No, solo quiero información sobre tratamientos</string>
+    <string name="preview_choice_not_sure">No estoy seguro/a</string>
+    <string name="preview_interests_title">¿Qué te gustaría explorar?</string>
+    <string name="preview_interest_whiter_smile">Sonrisa más blanca</string>
+    <string name="preview_interest_straighter_appearance">Apariencia más alineada</string>
+    <string name="preview_interest_closed_gaps">Espacios cerrados</string>
+    <string name="preview_interest_improved_tooth_shape">Forma de diente mejorada</string>
+    <string name="preview_interest_replaced_missing_tooth_appearance">Apariencia de diente faltante reemplazado</string>
+    <string name="preview_interest_more_even_smile">Sonrisa más pareja</string>
+    <string name="preview_interest_natural_veneer_style_appearance">Apariencia natural estilo carillas</string>
+    <string name="preview_disclaimer">Una vista previa de sonrisa es una visualización educativa, no una garantía de resultados del tratamiento. Los resultados reales dependen de tu salud dental, anatomía, plan de tratamiento y examen en persona.</string>
+    <string name="preview_result_label">Solo visualización digital, no es un diagnóstico, plan de tratamiento ni resultado garantizado.</string>
+    <string name="preview_submitted_message">Gracias. Tu solicitud de vista previa de sonrisa ha sido enviada a nuestro equipo para su revisión.</string>
+
+    <!-- Educational options -->
+    <string name="options_title">Tus opciones generales</string>
+    <string name="options_disclaimer">Estas son posibilidades generales, no un diagnóstico ni una recomendación de tratamiento personalizada. Un dentista con licencia debe examinarte antes de confirmar qué tratamiento es adecuado.</string>
+    <string name="options_empty_state">Comparte algunas inquietudes en el paso 1 y aquí te mostraremos algunas posibilidades generales.</string>
+
+    <string name="possibility_professional_in_office_whitening">Blanqueamiento profesional en el consultorio</string>
+    <string name="possibility_dentist_supervised_take_home_whitening">Blanqueamiento en casa supervisado por el dentista</string>
+    <string name="possibility_cleaning_and_stain_removal">Limpieza y eliminación de manchas</string>
+    <string name="possibility_restorative_options_for_discoloration">Opciones restaurativas para ciertos tipos de decoloración</string>
+    <string name="possibility_dental_bonding">Resina dental (bonding)</string>
+    <string name="possibility_porcelain_veneers">Carillas de porcelana</string>
+    <string name="possibility_clear_aligners">Alineadores transparentes</string>
+    <string name="possibility_combination_of_treatments">Una combinación de tratamientos</string>
+    <string name="possibility_dental_implant">Implante dental</string>
+    <string name="possibility_dental_bridge">Puente dental</string>
+    <string name="possibility_removable_partial_denture">Prótesis parcial removible</string>
+    <string name="possibility_other_options_after_examination">Otras opciones después de un examen</string>
+    <string name="possibility_dental_examination">Examen dental</string>
+    <string name="possibility_xrays">Radiografías</string>
+    <string name="possibility_filling">Empaste</string>
+    <string name="possibility_crown">Corona</string>
+    <string name="possibility_root_canal_treatment">Tratamiento de conducto</string>
+    <string name="possibility_extraction">Extracción</string>
+    <string name="possibility_other_care_depending_on_cause">Otro cuidado según la causa</string>
+
+    <!-- Contact -->
+    <string name="contact_title">¿Cómo podemos contactarte?</string>
+    <string name="contact_subtitle">Usamos esta información solo para dar seguimiento a tu solicitud de consulta.</string>
+    <string name="contact_first_name">Nombre</string>
+    <string name="contact_last_name">Apellido</string>
+    <string name="contact_email">Correo electrónico</string>
+    <string name="contact_mobile_phone">Teléfono móvil</string>
+    <string name="contact_preferred_method_title">Método de contacto preferido</string>
+    <string name="contact_method_phone_call">Llamada telefónica</string>
+    <string name="contact_method_text_message">Mensaje de texto</string>
+    <string name="contact_method_email">Correo electrónico</string>
+    <string name="contact_patient_status_title">¿Eres un paciente nuevo o existente?</string>
+    <string name="patient_status_new_patient">Paciente nuevo</string>
+    <string name="patient_status_existing_patient">Paciente existente</string>
+
+    <!-- Appointment -->
+    <string name="appointment_request_title">Solicitar una cita</string>
+    <string name="appointment_request_subtitle">Indica una fecha y horario preferidos. Nuestro equipo confirmará la disponibilidad.</string>
+    <string name="appointment_pick_date">Elige una fecha preferida</string>
+    <string name="appointment_time_of_day_title">Horario preferido</string>
+    <string name="time_of_day_morning">Mañana</string>
+    <string name="time_of_day_afternoon">Tarde</string>
+    <string name="time_of_day_evening">Noche</string>
+    <string name="time_of_day_no_preference">Sin preferencia</string>
+    <string name="appointment_note_label">¿Algo más que debamos saber? (opcional)</string>
+
+    <!-- Review -->
+    <string name="review_title">Revisa tu evaluación</string>
+    <string name="review_subtitle">Confirma que todo esté correcto antes de enviar.</string>
+    <string name="review_section_concerns">Inquietudes</string>
+    <string name="review_section_goals">Metas</string>
+    <string name="review_section_photos">Fotos</string>
+    <string name="review_section_contact">Información de contacto</string>
+    <string name="review_photos_count">%1$d foto(s) agregada(s)</string>
+    <string name="review_edit">Editar</string>
+    <string name="review_privacy_notice">Tu información se trata con cuidado y privacidad. Un dentista debe examinarte antes de confirmar el tratamiento.</string>
+
+    <!-- Confirmation -->
+    <string name="confirmation_title">¡Gracias!</string>
+    <string name="confirmation_body">Tu evaluación de sonrisa ha sido enviada. Un miembro del equipo de Palmetto Dental Studio se pondrá en contacto para hablar sobre tus opciones. No hay obligación de comenzar un tratamiento.</string>
+    <string name="confirmation_done_button">Volver al inicio</string>
+    <string name="confirmation_error">No pudimos enviar tu evaluación. Verifica tu conexión e inténtalo de nuevo.</string>
+</resources>

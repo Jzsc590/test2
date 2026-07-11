@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_hero_headline">Descubre lo que es posible para tu sonrisa.</string>
+    <string name="home_hero_body">Completa una evaluación privada de tu sonrisa, explora opciones generales de tratamiento y solicita una consulta con Palmetto Dental Studio.</string>
+    <string name="home_hero_primary_cta">Comenzar mi evaluación de sonrisa</string>
+    <string name="home_hero_secondary_cta">Tengo una emergencia dental</string>
+
+    <string name="home_trust_private">Privado y seguro</string>
+    <string name="home_trust_time">Toma unos 3 minutos</string>
+    <string name="home_trust_no_obligation">Sin obligación</string>
+    <string name="home_trust_bilingual">Inglés y español</string>
+    <string name="home_trust_reviewed">Revisado por un profesional dental</string>
+
+    <string name="home_quick_actions_title">Acciones rápidas</string>
+    <string name="home_quick_action_appointment">Solicitar cita</string>
+    <string name="home_quick_action_call">Llamar al consultorio</string>
+    <string name="home_quick_action_directions">Obtener direcciones</string>
+    <string name="home_quick_action_services">Explorar servicios</string>
+    <string name="home_quick_action_pricing">Ver precios</string>
+    <string name="home_quick_action_question">Hacer una pregunta</string>
+
+    <string name="home_popular_services_title">Servicios populares</string>
+
+    <string name="home_how_it_works_title">Cómo funciona</string>
+    <string name="home_how_it_works_step1">Comparte tus metas.</string>
+    <string name="home_how_it_works_step2">Sube fotos de tu sonrisa.</string>
+    <string name="home_how_it_works_step3">Explora opciones y solicita una consulta.</string>
+
+    <string name="home_final_cta_title">¿Listo para explorar tus opciones?</string>
+    <string name="home_final_cta_button">Comenzar evaluación</string>
+
+    <string name="home_office_not_configured">Contacta a Palmetto Dental Studio para más información.</string>
+</resources>

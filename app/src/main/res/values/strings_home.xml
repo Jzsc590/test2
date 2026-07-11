@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_hero_headline">See what may be possible for your smile.</string>
+    <string name="home_hero_body">Complete a private smile assessment, explore general treatment options, and request a consultation with Palmetto Dental Studio.</string>
+    <string name="home_hero_primary_cta">Start My Smile Assessment</string>
+    <string name="home_hero_secondary_cta">I Have a Dental Emergency</string>
+
+    <string name="home_trust_private">Private and secure</string>
+    <string name="home_trust_time">Takes about 3 minutes</string>
+    <string name="home_trust_no_obligation">No obligation</string>
+    <string name="home_trust_bilingual">English and Spanish</string>
+    <string name="home_trust_reviewed">Reviewed by a dental professional</string>
+
+    <string name="home_quick_actions_title">Quick actions</string>
+    <string name="home_quick_action_appointment">Request Appointment</string>
+    <string name="home_quick_action_call">Call the Office</string>
+    <string name="home_quick_action_directions">Get Directions</string>
+    <string name="home_quick_action_services">Explore Services</string>
+    <string name="home_quick_action_pricing">View Pricing</string>
+    <string name="home_quick_action_question">Ask a Question</string>
+
+    <string name="home_popular_services_title">Popular services</string>
+
+    <string name="home_how_it_works_title">How it works</string>
+    <string name="home_how_it_works_step1">Share your goals.</string>
+    <string name="home_how_it_works_step2">Upload smile photos.</string>
+    <string name="home_how_it_works_step3">Explore options and request a consultation.</string>
+
+    <string name="home_final_cta_title">Ready to explore your options?</string>
+    <string name="home_final_cta_button">Begin Assessment</string>
+
+    <string name="home_office_not_configured">Contact Palmetto Dental Studio for office details.</string>
+</resources>

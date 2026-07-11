@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="emergency_start_title">Dental emergency?</string>
+    <string name="emergency_start_body">We are here to help you understand what to do next. Answer a few quick questions, and if this looks urgent, we will point you toward calling the office right away.</string>
+    <string name="emergency_start_call_now">Call Palmetto Dental Studio now</string>
+    <string name="emergency_start_continue">Answer a few quick questions</string>
+
+    <string name="emergency_questions_title">Tell us what is happening</string>
+    <string name="emergency_q_bleeding">Are you experiencing severe or uncontrolled bleeding?</string>
+    <string name="emergency_q_swelling">Do you have facial or gum swelling?</string>
+    <string name="emergency_q_trauma">Did you experience a facial injury, or was a tooth knocked out?</string>
+    <string name="emergency_q_pain_severity">How severe is your pain, from 0 to 10?</string>
+    <string name="emergency_q_uncontrolled_pain">Would you describe the pain as severe and unrelenting?</string>
+    <string name="emergency_q_broken_tooth">Do you have a broken or cracked tooth?</string>
+    <string name="emergency_q_lost_restoration">Did you lose a filling or crown?</string>
+    <string name="emergency_see_guidance">See guidance</string>
+
+    <string name="emergency_result_seek_immediate_care_title">Please seek immediate care</string>
+    <string name="emergency_result_seek_immediate_care_body">What you have described may need urgent attention. Please call Palmetto Dental Studio right away, or seek emergency medical care if you cannot reach us.</string>
+    <string name="emergency_result_contact_office_today_title">Please contact the office today</string>
+    <string name="emergency_result_contact_office_today_body">This sounds like it should not wait. Please call Palmetto Dental Studio as soon as possible so our team can help.</string>
+    <string name="emergency_result_schedule_soon_title">Let\'s get you scheduled soon</string>
+    <string name="emergency_result_schedule_soon_body">This does not sound like it needs emergency care right now, but it is worth being seen soon. You can call the office or request an appointment.</string>
+    <string name="emergency_result_not_likely_emergency_title">This may not be an emergency</string>
+    <string name="emergency_result_not_likely_emergency_body">Based on what you shared, this may not need urgent care, but we are happy to help you get scheduled or answer questions.</string>
+
+    <string name="emergency_callback_title">Request a callback</string>
+    <string name="emergency_callback_subtitle">Share your name and phone number and our team will reach out.</string>
+    <string name="emergency_callback_submit">Request callback</string>
+    <string name="emergency_callback_submitted">Thank you. Our team has been notified and will follow up shortly.</string>
+</resources>

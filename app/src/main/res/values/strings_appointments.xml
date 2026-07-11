@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="appointments_title">Appointments</string>
+    <string name="appointments_empty_state">You do not have any appointment requests yet.</string>
+    <string name="appointments_empty_cta">Request an appointment</string>
+    <string name="appointment_status_requested">Requested</string>
+    <string name="appointment_status_confirmed">Confirmed</string>
+    <string name="appointment_status_rescheduled">Rescheduled</string>
+    <string name="appointment_status_cancelled">Cancelled</string>
+    <string name="appointment_status_completed">Completed</string>
+    <string name="appointment_detail_title">Appointment details</string>
+    <string name="appointment_detail_requested_date">Requested date</string>
+    <string name="appointment_detail_confirmed_date">Confirmed date</string>
+    <string name="appointment_detail_time_preference">Preferred time</string>
+    <string name="appointment_detail_note">Note</string>
+</resources>

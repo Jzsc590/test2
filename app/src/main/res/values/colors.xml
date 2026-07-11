@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Calm, premium dental-office palette: deep teal (trust, clinical calm),
+         warm cream (welcoming, non-clinical), soft gold accent (premium). -->
+    <color name="palmetto_teal_10">#04120F</color>
+    <color name="palmetto_teal_20">#0A2622</color>
+    <color name="palmetto_teal_30">#0F3A34</color>
+    <color name="palmetto_teal_40">#0F5C55</color>
+    <color name="palmetto_teal_50">#177A70</color>
+    <color name="palmetto_teal_80">#8FCFC5</color>
+    <color name="palmetto_teal_90">#CDE9E4</color>
+    <color name="palmetto_teal_95">#E6F4F1</color>
+
+    <color name="palmetto_gold_40">#B8863E</color>
+    <color name="palmetto_gold_80">#E7C88C</color>
+    <color name="palmetto_gold_90">#F5E5C8</color>
+
+    <color name="palmetto_cream_95">#FBF6EC</color>
+    <color name="palmetto_cream_99">#FFFDF8</color>
+
+    <color name="palmetto_coral_40">#B3412F</color>
+    <color name="palmetto_coral_90">#F8DAD3</color>
+
+    <color name="palmetto_neutral_10">#1A1C1B</color>
+    <color name="palmetto_neutral_40">#5D6360</color>
+    <color name="palmetto_neutral_80">#C4C8C4</color>
+    <color name="palmetto_neutral_90">#E1E3DE</color>
+
+    <color name="splash_background">#0F5C55</color>
+</resources>

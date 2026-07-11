@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="settings_title">More</string>
+    <string name="settings_language">Language</string>
+    <string name="settings_privacy">Privacy notice</string>
+    <string name="settings_terms">Terms of use</string>
+    <string name="settings_accessibility">Accessibility</string>
+    <string name="settings_staff_login">Staff sign in</string>
+    <string name="settings_about">About Palmetto Smile Studio</string>
+    <string name="settings_version">Version %1$s</string>
+
+    <string name="privacy_title">Privacy notice</string>
+    <string name="privacy_body">Palmetto Dental Studio treats the information and photos you share with care and privacy. Information you submit is used only to review your consultation request and to follow up with you. Photos are stored securely and are only viewed by our clinical and front-desk team for the purpose of understanding your goals ahead of an in-person examination. You may request that your information be deleted at any time by contacting our office. We do not sell your information.</string>
+
+    <string name="terms_title">Terms of use</string>
+    <string name="terms_body">Palmetto Smile Studio provides general dental education, pricing estimates, and a way to request a consultation with Palmetto Dental Studio. Nothing in this app is a diagnosis, a treatment plan, or a guarantee of results. A licensed dentist must examine you in person before any treatment is confirmed. By using this app you agree that the information you submit is accurate to the best of your knowledge and that Palmetto Dental Studio may contact you about your request using the details you provide.</string>
+
+    <string name="accessibility_title">Accessibility</string>
+    <string name="accessibility_body">Palmetto Smile Studio is built with Jetpack Compose and Material 3, which support system font scaling, screen readers such as TalkBack, and high-contrast display settings. If you encounter any part of the app that is difficult to use with assistive technology, please let Palmetto Dental Studio know so we can improve it.</string>
+</resources>

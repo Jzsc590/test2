@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="staff_login_title">Inicio de sesión del personal</string>
+    <string name="staff_login_subtitle">Solo para el equipo de Palmetto Dental Studio.</string>
+    <string name="staff_login_email">Correo de trabajo</string>
+    <string name="staff_login_password">Contraseña</string>
+    <string name="staff_login_submit">Iniciar sesión</string>
+    <string name="staff_login_error">No pudimos iniciar tu sesión. Verifica tu correo y contraseña.</string>
+
+    <string name="staff_dashboard_title">Panel</string>
+    <string name="staff_dashboard_welcome">Bienvenido de nuevo, %1$s</string>
+    <string name="staff_dashboard_leads">Clientes potenciales</string>
+    <string name="staff_dashboard_tasks">Tareas</string>
+    <string name="staff_dashboard_previews">Vistas previas de sonrisa</string>
+    <string name="staff_dashboard_settings">Configuración</string>
+    <string name="staff_dashboard_sign_out">Cerrar sesión</string>
+
+    <string name="staff_leads_title">Clientes potenciales</string>
+    <string name="staff_leads_empty">Aún no hay clientes potenciales.</string>
+    <string name="staff_lead_detail_title">Detalles del cliente potencial</string>
+    <string name="staff_lead_status_label">Estado</string>
+    <string name="staff_lead_source_label">Origen</string>
+    <string name="staff_lead_concerns_label">Inquietudes</string>
+    <string name="staff_lead_notes_label">Notas</string>
+    <string name="staff_lead_marketing_source_label">Fuente de marketing</string>
+    <string name="staff_lead_emergency_badge">Emergencia</string>
+
+    <string name="lead_status_new">Nuevo</string>
+    <string name="lead_status_contacted">Contactado</string>
+    <string name="lead_status_scheduled">Programado</string>
+    <string name="lead_status_completed">Completado</string>
+    <string name="lead_status_not_interested">No interesado</string>
+
+    <string name="lead_source_smile_assessment">Evaluación de sonrisa</string>
+    <string name="lead_source_emergency_triage">Triaje de emergencia</string>
+    <string name="lead_source_ask_a_question">Pregunta</string>
+    <string name="lead_source_appointment_request">Solicitud de cita</string>
+
+    <string name="staff_tasks_title">Tareas</string>
+    <string name="staff_tasks_empty">No hay tareas por ahora.</string>
+
+    <string name="staff_previews_title">Solicitudes de vista previa de sonrisa</string>
+    <string name="staff_previews_empty">No hay solicitudes de vista previa pendientes.</string>
+    <string name="staff_preview_approve">Aprobar y enviar</string>
+    <string name="staff_preview_decline">Rechazar</string>
+
+    <string name="staff_settings_title">Configuración del personal</string>
+    <string name="staff_settings_signed_in_as">Sesión iniciada como %1$s</string>
+</resources>

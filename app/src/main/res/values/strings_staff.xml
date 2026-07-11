@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="staff_login_title">Staff sign in</string>
+    <string name="staff_login_subtitle">For Palmetto Dental Studio team members only.</string>
+    <string name="staff_login_email">Work email</string>
+    <string name="staff_login_password">Password</string>
+    <string name="staff_login_submit">Sign in</string>
+    <string name="staff_login_error">We could not sign you in. Please check your email and password.</string>
+
+    <string name="staff_dashboard_title">Dashboard</string>
+    <string name="staff_dashboard_welcome">Welcome back, %1$s</string>
+    <string name="staff_dashboard_leads">Leads</string>
+    <string name="staff_dashboard_tasks">Tasks</string>
+    <string name="staff_dashboard_previews">Smile previews</string>
+    <string name="staff_dashboard_settings">Settings</string>
+    <string name="staff_dashboard_sign_out">Sign out</string>
+
+    <string name="staff_leads_title">Leads</string>
+    <string name="staff_leads_empty">No leads yet.</string>
+    <string name="staff_lead_detail_title">Lead details</string>
+    <string name="staff_lead_status_label">Status</string>
+    <string name="staff_lead_source_label">Source</string>
+    <string name="staff_lead_concerns_label">Concerns</string>
+    <string name="staff_lead_notes_label">Notes</string>
+    <string name="staff_lead_marketing_source_label">Marketing source</string>
+    <string name="staff_lead_emergency_badge">Emergency</string>
+
+    <string name="lead_status_new">New</string>
+    <string name="lead_status_contacted">Contacted</string>
+    <string name="lead_status_scheduled">Scheduled</string>
+    <string name="lead_status_completed">Completed</string>
+    <string name="lead_status_not_interested">Not interested</string>
+
+    <string name="lead_source_smile_assessment">Smile assessment</string>
+    <string name="lead_source_emergency_triage">Emergency triage</string>
+    <string name="lead_source_ask_a_question">Ask a question</string>
+    <string name="lead_source_appointment_request">Appointment request</string>
+
+    <string name="staff_tasks_title">Tasks</string>
+    <string name="staff_tasks_empty">No tasks right now.</string>
+
+    <string name="staff_previews_title">Smile preview requests</string>
+    <string name="staff_previews_empty">No pending preview requests.</string>
+    <string name="staff_preview_approve">Approve and send</string>
+    <string name="staff_preview_decline">Decline</string>
+
+    <string name="staff_settings_title">Staff settings</string>
+    <string name="staff_settings_signed_in_as">Signed in as %1$s</string>
+</resources>

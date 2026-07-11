@@ -1,0 +1,32 @@
+# Copy this file to local.properties (which is git-ignored) and fill in real values.
+# local.properties is never committed to version control.
+
+# Path to the Android SDK on your machine. Android Studio fills this in automatically.
+sdk.dir=/path/to/Android/sdk
+
+# ---- Supabase ----
+# Project Settings -> API in your Supabase dashboard.
+# The anon key is safe for client apps ONLY when combined with Row Level Security
+# policies on every table and storage bucket. See supabase/schema.sql.
+SUPABASE_URL=https://your-project-ref.supabase.co
+SUPABASE_ANON_KEY=your-anon-public-key
+
+# ---- Palmetto Dental Studio office information ----
+# These values populate the app's contact/call/directions actions. Do not leave
+# placeholder values in a real release build.
+OFFICE_PHONE=+1-555-555-5555
+OFFICE_EMAIL=info@palmettodentalstudio.com
+OFFICE_ADDRESS=123 Main Street, Suite 100, Yourtown, SC 29000
+OFFICE_BOOKING_URL=https://palmettodentalstudio.com/book
+
+# ---- Smile preview image-generation provider ----
+# "none" routes every preview request straight to the staff review queue instead
+# of calling a generation provider. Set to a supported provider key once one is
+# integrated server-side (see core/domain/preview/ImagePreviewProvider.kt).
+IMAGE_PREVIEW_PROVIDER=none
+
+# ---- Release signing (optional, only needed for release builds) ----
+RELEASE_STORE_FILE=
+RELEASE_STORE_PASSWORD=
+RELEASE_KEY_ALIAS=
+RELEASE_KEY_PASSWORD=

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_title">Explore</string>
+    <string name="explore_services_section">Services</string>
+    <string name="explore_education_section">Learn</string>
+    <string name="explore_empty_state">We could not load services right now. Please check your connection.</string>
+
+    <string name="service_category_cosmetic">Cosmetic</string>
+    <string name="service_category_restorative">Restorative</string>
+    <string name="service_category_preventive">Preventive</string>
+    <string name="service_category_implants">Implants</string>
+    <string name="service_category_emergency">Emergency</string>
+    <string name="service_category_orthodontic">Orthodontic</string>
+
+    <string name="service_detail_related_cta">Start a smile assessment about this</string>
+    <string name="article_detail_back">Back to articles</string>
+</resources>

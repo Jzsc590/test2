@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="explore_title">Explorar</string>
+    <string name="explore_services_section">Servicios</string>
+    <string name="explore_education_section">Aprender</string>
+    <string name="explore_empty_state">No pudimos cargar los servicios en este momento. Verifica tu conexión.</string>
+
+    <string name="service_category_cosmetic">Cosmético</string>
+    <string name="service_category_restorative">Restaurativo</string>
+    <string name="service_category_preventive">Preventivo</string>
+    <string name="service_category_implants">Implantes</string>
+    <string name="service_category_emergency">Emergencia</string>
+    <string name="service_category_orthodontic">Ortodoncia</string>
+
+    <string name="service_detail_related_cta">Comenzar una evaluación de sonrisa sobre esto</string>
+    <string name="article_detail_back">Volver a los artículos</string>
+</resources>

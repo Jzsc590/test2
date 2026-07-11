@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pricing_title">General pricing</string>
+    <string name="pricing_disclaimer">Prices are general planning estimates only. Final fees depend on your examination, X-rays, treatment complexity, materials, insurance benefits, and personalized treatment plan.</string>
+    <string name="pricing_not_configured">Contact Palmetto Dental Studio for current pricing information.</string>
+    <string name="pricing_starting_at">Starting at %1$s</string>
+    <string name="pricing_range">%1$s–%2$s</string>
+    <string name="pricing_examination_required">An examination is required before this treatment can begin.</string>
+    <string name="pricing_financing_available">Financing options may be available.</string>
+    <string name="pricing_last_updated">Last updated %1$s</string>
+
+    <string name="pricing_category_professional_whitening">Professional whitening</string>
+    <string name="pricing_category_dental_bonding">Dental bonding (per tooth)</string>
+    <string name="pricing_category_porcelain_veneers">Porcelain veneers (per tooth)</string>
+    <string name="pricing_category_clear_aligners">Clear aligners</string>
+    <string name="pricing_category_dental_implant">Dental implant treatment</string>
+    <string name="pricing_category_crown">Crown</string>
+    <string name="pricing_category_bridge">Bridge</string>
+    <string name="pricing_category_emergency_examination">Emergency examination</string>
+    <string name="pricing_category_new_patient_examination">New-patient examination</string>
+    <string name="pricing_category_cleaning">Cleaning</string>
+
+    <string name="pricing_unit_flat">Flat fee</string>
+    <string name="pricing_unit_per_tooth">Per tooth</string>
+    <string name="pricing_unit_per_arch">Per arch</string>
+    <string name="pricing_unit_per_visit">Per visit</string>
+
+    <!-- Payment estimator -->
+    <string name="estimator_title">Monthly payment estimator</string>
+    <string name="estimator_treatment_amount">Estimated treatment amount</string>
+    <string name="estimator_down_payment">Down payment</string>
+    <string name="estimator_term_title">Financing term</string>
+    <string name="estimator_term_months">%1$d months</string>
+    <string name="estimator_zero_interest_badge">Zero-interest example</string>
+    <string name="estimator_interest_bearing_badge">Interest-bearing example</string>
+    <string name="estimator_monthly_payment">Estimated monthly payment</string>
+    <string name="estimator_total_of_payments">Total of payments</string>
+    <string name="estimator_total_interest">Total interest</string>
+    <string name="estimator_third_party_note">Financing may be offered through %1$s.</string>
+    <string name="estimator_disclaimer">This estimate is for educational purposes only. Financing is subject to provider terms, credit approval, and final treatment cost.</string>
+</resources>

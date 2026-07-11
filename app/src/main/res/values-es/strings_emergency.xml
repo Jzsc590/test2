@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="emergency_start_title">¿Emergencia dental?</string>
+    <string name="emergency_start_body">Estamos aquí para ayudarte a entender qué hacer a continuación. Responde algunas preguntas rápidas y, si parece urgente, te orientaremos para llamar al consultorio de inmediato.</string>
+    <string name="emergency_start_call_now">Llamar a Palmetto Dental Studio ahora</string>
+    <string name="emergency_start_continue">Responder algunas preguntas rápidas</string>
+
+    <string name="emergency_questions_title">Cuéntanos qué está pasando</string>
+    <string name="emergency_q_bleeding">¿Tienes sangrado intenso o no controlado?</string>
+    <string name="emergency_q_swelling">¿Tienes hinchazón facial o en las encías?</string>
+    <string name="emergency_q_trauma">¿Sufriste una lesión facial o se te desprendió un diente?</string>
+    <string name="emergency_q_pain_severity">¿Qué tan intenso es tu dolor, de 0 a 10?</string>
+    <string name="emergency_q_uncontrolled_pain">¿Describirías el dolor como intenso y constante?</string>
+    <string name="emergency_q_broken_tooth">¿Tienes un diente roto o agrietado?</string>
+    <string name="emergency_q_lost_restoration">¿Perdiste un empaste o una corona?</string>
+    <string name="emergency_see_guidance">Ver orientación</string>
+
+    <string name="emergency_result_seek_immediate_care_title">Busca atención inmediata</string>
+    <string name="emergency_result_seek_immediate_care_body">Lo que has descrito puede necesitar atención urgente. Llama a Palmetto Dental Studio de inmediato, o busca atención médica de emergencia si no puedes contactarnos.</string>
+    <string name="emergency_result_contact_office_today_title">Contacta al consultorio hoy</string>
+    <string name="emergency_result_contact_office_today_body">Esto no debería esperar. Llama a Palmetto Dental Studio lo antes posible para que nuestro equipo pueda ayudarte.</string>
+    <string name="emergency_result_schedule_soon_title">Programemos tu cita pronto</string>
+    <string name="emergency_result_schedule_soon_body">Esto no parece requerir atención de emergencia en este momento, pero vale la pena que te atiendan pronto. Puedes llamar al consultorio o solicitar una cita.</string>
+    <string name="emergency_result_not_likely_emergency_title">Esto podría no ser una emergencia</string>
+    <string name="emergency_result_not_likely_emergency_body">Según lo que compartiste, esto podría no necesitar atención urgente, pero con gusto te ayudamos a programar una cita o responder tus preguntas.</string>
+
+    <string name="emergency_callback_title">Solicitar una devolución de llamada</string>
+    <string name="emergency_callback_subtitle">Comparte tu nombre y número de teléfono y nuestro equipo se pondrá en contacto.</string>
+    <string name="emergency_callback_submit">Solicitar devolución de llamada</string>
+    <string name="emergency_callback_submitted">Gracias. Nuestro equipo ha sido notificado y se comunicará contigo pronto.</string>
+</resources>

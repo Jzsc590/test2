@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder brand mark: a simple smile arc. Replace with the real
+     Palmetto Smile Studio logo before release. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M30,46 C30,68 44,80 54,80 C64,80 78,68 78,46"
+        android:strokeColor="#FBF6EC"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FBF6EC"
+        android:pathData="M46,50 a4,4 0 1,0 0.01,0 z" />
+    <path
+        android:fillColor="#FBF6EC"
+        android:pathData="M62,50 a4,4 0 1,0 0.01,0 z" />
+</vector>

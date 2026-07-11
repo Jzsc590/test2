@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_slide1_title">Explora las opciones para tu sonrisa</string>
+    <string name="onboarding_slide1_body">Cuéntanos qué te gustaría mejorar y recibe información general sobre los posibles servicios dentales.</string>
+    <string name="onboarding_slide2_title">Comparte fotos de forma privada</string>
+    <string name="onboarding_slide2_body">Sube fotos de tu sonrisa de forma segura para que el equipo de Palmetto Dental Studio pueda entender mejor tus inquietudes.</string>
+    <string name="onboarding_slide3_title">Solicita una consulta</string>
+    <string name="onboarding_slide3_body">Consulta rangos de precios generales, haz preguntas y solicita una cita sin presión.</string>
+    <string name="onboarding_language_prompt">Elige tu idioma</string>
+    <string name="onboarding_language_english">English</string>
+    <string name="onboarding_language_spanish">Español</string>
+</resources>
