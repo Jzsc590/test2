@@ -1,0 +1,33 @@
+{
+  "title": "Sample Quiz (replace with your PDF)",
+  "sections": [
+    {
+      "name": "Section 1: Sample",
+      "questions": [
+        {
+          "question": "This is a placeholder question. Which planet is closest to the Sun?",
+          "choices": ["Venus", "Mercury", "Earth", "Mars"],
+          "answer": 1,
+          "explanation": "Mercury orbits closest to the Sun, at about 58 million km on average."
+        },
+        {
+          "question": "What is 7 x 8?",
+          "choices": ["54", "56", "64", "48"],
+          "answer": 1,
+          "explanation": "7 x 8 = 56. A handy trick: 5, 6, 7, 8 -> 56 = 7 x 8."
+        }
+      ]
+    },
+    {
+      "name": "Section 2: Sample",
+      "questions": [
+        {
+          "question": "Water boils at what temperature at sea level?",
+          "choices": ["90 °C", "100 °C", "110 °C", "212 °C"],
+          "answer": 1,
+          "explanation": "At standard sea-level pressure water boils at 100 °C (212 °F). 212 is the Fahrenheit value, not Celsius."
+        }
+      ]
+    }
+  ]
+}
